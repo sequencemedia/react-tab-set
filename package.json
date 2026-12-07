@@ -1,6 +1,6 @@
 {
   "name": "react-tab-set",
-  "version": "2.1.235",
+  "version": "2.1.236",
   "description": "A React Tab Set component",
   "main": "./src/index.mjs",
   "type": "module",
